@@ -1,0 +1,14 @@
+Armadura_Mark10.0.SLDPRT
+Assem_MarkMark10.0.SLDASM
+Assem_MarkMark10.0_Soccer.SLDASM
+Base_delantera _Mark10.0_soccer.SLDPRT
+Base_delantera _Mark10.0_soccer_v1.SLDPRT
+Base_delantera_Mark10.0_sumo.SLDPRT
+Base_Inferior_Mark10.0.SLDPRT
+Base_media_Mark10.0.SLDPRT
+Base_Motores_Mark10.0.SLDPRT
+bateria.SLDPRT
+DC_CoreMotor_Jsumo.SLDPRT
+Llanta_D30-21.6.SLDPRT
+PCB_Vortex2.SLDPRT
+tapa_Mark10.0.SLDPRT
